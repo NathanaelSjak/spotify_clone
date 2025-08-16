@@ -1,0 +1,28 @@
+.footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--color3);
+    color: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    width: 200vh;
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-section h4 {
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    margin: 5px 0;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}

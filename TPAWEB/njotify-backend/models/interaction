@@ -1,0 +1,15 @@
+package models
+
+import (
+	"time"
+
+	"gorm.io/gorm"
+)
+
+type Interaction struct {
+	gorm.Model
+	UserID          int
+	SongID          int
+	InteractionType string `gorm:"size:50"`
+	Timestamp       time.Time
+}

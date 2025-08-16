@@ -1,0 +1,150 @@
+:root {
+    --color1: #456256; /* Dark Green */
+    --color2: #8cd867; /* Light Green */
+    --color3: #1c1a27; /* Dark Purple */
+    --color4: #9575c6; /* Light Purple */
+    --color5: #7a5a94; /* Medium Purple */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color3);
+    color: #fff;
+}
+
+.login-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: var(--color4);
+}
+
+.login-form-container {
+    background-color: var(--color3);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.google-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 400px;
+}
+
+.google-button img {
+    width: 20px;
+    margin-right: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    background-color: #fff !important;
+    color: #000 !important;
+    box-sizing: border-box;
+}
+
+.login-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #1db954;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.login-button:hover {
+    background-color: #1ed760;
+}
+
+.forgot-password-link {
+    display: block;
+    margin-top: 20px;
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.forgot-password-link:hover {
+    text-decoration: underline;
+}
+
+.register-link {
+    margin-top: 20px;
+}
+
+.register-link a {
+    color: #1db954;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: var(--color4);
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer p {
+    margin: 10px 0 0 0;
+    color: #b3b3b3;
+}

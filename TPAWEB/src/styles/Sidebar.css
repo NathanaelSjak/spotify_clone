@@ -1,0 +1,280 @@
+:root {
+    --color1: #456256; /* Dark Green */
+    --color2: #8cd867; /* Light Green */
+    --color3: #1c1a27; /* Dark Purple */
+    --color4: #9575c6; /* Light Purple */
+    --color5: #7a5a94; /* Medium Purple */
+}
+
+.sidebar {
+    width: 25vw;
+    height: 100vh; /* Full height */
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color3);
+    color: #fff;
+    padding: 10px;
+}
+
+.navigation,
+.library {
+    background-color: var(--color5);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.library {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.nav-link {
+    color: #b3b3b3;
+    text-decoration: none;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-link svg {
+    margin-right: 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #fff;
+}
+
+.library-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-button {
+    background-color: var(--color5);
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.library-filters-container {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.library-filters {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+}
+
+.library-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.filter-button {
+    background: var(--color3);
+    border: none;
+    border-radius: 16px;
+    padding: 5px 10px;
+    color: #b3b3b3;
+    cursor: pointer;
+    margin-right: 5px;
+    flex-shrink: 0;
+}
+
+.filter-button:hover {
+    background: var(--color4);
+    color: #fff;
+}
+
+.arrow-button {
+    background: none;
+    border: none;
+    color: #b3b3b3;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+}
+
+.arrow-button:hover {
+    color: #fff;
+}
+
+.skibidi {
+    flex-grow: 1;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #404040 var(--color3);
+}
+
+.skibidi::-webkit-scrollbar {
+    width: 5px;
+}
+
+.skibidi::-webkit-scrollbar-track {
+    background: var(--color4);
+    border-radius: 10px;
+}
+
+.skibidi::-webkit-scrollbar-thumb {
+    background: var(--color4);
+    border-radius: 10px;
+}
+
+.skibidi::-webkit-scrollbar-thumb:hover {
+    background: var(--color4);
+}
+
+.skibidi-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    background-color: var(--color3);
+}
+
+.skibidi-item:hover {
+    background-color: var(--color1);
+}
+
+.sidebar-skibidi-image {
+    width: 45px;
+    height: 45px;
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+.skibidi-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.skibidi-title {
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.skibidi-creator {
+    color: #b3b3b3;
+    margin-top: 0;
+}
+
+.modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content-skibidi {
+    background-color: var(--color3);
+    border-radius: 8px;
+    padding: 20px;
+    width: 400px;
+    max-width: 90%;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal h2,
+.modal h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+}
+
+.upload-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+    border: 2px dashed var(--color5);
+    border-radius: 8px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.upload-input {
+    display: none;
+}
+
+.upload-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.upload-placeholder img {
+    width: 15vh;
+    height: 15vh;
+    margin-top: 3vh;
+}
+
+.form-fields {
+    width: 27vh;
+}
+
+.modal-actions button {
+    background-color: var(--color5);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.modal-actions button:hover {
+    background-color: var(--color4);
+}
+
+.modal-actions button:last-child {
+    background-color: var(--color2);
+}
+
+.modal-actions button:last-child:hover {
+    background-color: var(--color1);
+}

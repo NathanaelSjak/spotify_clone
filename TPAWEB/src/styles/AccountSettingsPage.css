@@ -1,0 +1,43 @@
+.account-settings-page {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: var(--color3);
+  }
+
+  .account-settings-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .account-settings-section {
+    margin-bottom: 40px;
+    background-color: #2C2C2E;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .account-settings-section h2 {
+    color: #fff;
+    margin-bottom: 20px;
+  }
+
+  .account-settings-section ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .account-settings-section li {
+    margin-bottom: 10px;
+  }
+
+  .account-settings-section a {
+    color: var(--color4);
+    text-decoration: none;
+  }
+
+  .account-settings-section a:hover {
+    text-decoration: underline;
+  }

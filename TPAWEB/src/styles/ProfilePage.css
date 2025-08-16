@@ -1,0 +1,185 @@
+:root {
+    --color1: #456256; /* Dark Green */
+    --color2: #8CD867; /* Light Green */
+    --color3: #1C1A27; /* Dark Purple */
+    --color4: #9575C6; /* Light Purple */
+    --color5: #7A5A94; /* Medium Purple */
+}
+
+.profile-page {
+    display: flex;
+    height: 100vh;
+    background-color: var(--color3);
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.top-bar-container {
+    width: 100%;
+}
+
+.content {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.user-details {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.profile-image {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.edit-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    display: none;
+}
+
+.profile-image:hover .edit-overlay {
+    display: block;
+}
+
+.profile-info {
+    margin-top: 20px;
+}
+
+.profile-info h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.profile-stats {
+    display: flex;
+    gap: 20px;
+    font-size: 16px;
+    color: var(--color4);
+}
+
+.section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h3 {
+    font-size: 24px;
+    color: #fff;
+}
+
+.show-more-button {
+    background-color: var(--color5);
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.show-more-button:hover {
+    background-color: var(--color4);
+}
+
+.playlist-grid,
+.profile-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.playlist-item,
+.profile-item {
+    background-color: var(--color3);
+    border-radius: 8px;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.playlist-item img,
+.profile-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.playlist-title,
+.profile-name {
+    font-weight: bold;
+    color: #fff;
+    margin-top: 10px; /* Add margin-top to create space between the image and title */
+}
+
+.profile-info {
+    color: #b3b3b3;
+}
+
+.profile-item img {
+    border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+    .playlist-item,
+    .profile-item {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .playlist-item,
+    .profile-item {
+        width: 100%;
+    }
+}
+
+.main-content-right-open {
+    margin-right: 18vw; /* Adjust this value based on the right bar width */
+}
+
+.bottom-bar-container {
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}

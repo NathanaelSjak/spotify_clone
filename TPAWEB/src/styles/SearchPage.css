@@ -1,0 +1,68 @@
+/* SearchPage.css */
+.search-page {
+    display: flex;
+    height: 100vh;
+    background-color: var(--color3);
+  }
+
+  .main-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    height: 100%;
+    transition: width 0.3s ease;
+  }
+
+  .top-bar-container {
+    width: 100%;
+  }
+
+  .search-content {
+    flex-grow: 1;
+    padding: 20px;
+  }
+
+  .search-bar {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-size: 18px;
+  }
+
+  .recent-searches {
+    margin-bottom: 20px;
+  }
+
+  .recent-searches h2 {
+    color: #fff;
+  }
+
+  .search-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .search-item {
+    background-color: var(--color5);
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .browse-all-button {
+    background-color: var(--color5);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+  }
+
+  .browse-all-button:hover {
+    background-color: var(--color4);
+  }

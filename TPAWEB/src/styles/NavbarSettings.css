@@ -1,0 +1,26 @@
+.navbar-settings {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #1C1A27;
+  }
+
+  .navbar-settings-logo img {
+    height: 40px;
+  }
+
+  .navbar-settings-links {
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar-settings-link {
+    margin-left: 20px;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .navbar-settings-link:hover {
+    text-decoration: underline;
+  }

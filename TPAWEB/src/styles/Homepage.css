@@ -1,0 +1,214 @@
+:root {
+    --color1: #456256; /* Dark Green */
+    --color2: #8cd867; /* Light Green */
+    --color3: #1c1a27; /* Dark Purple */
+    --color4: #9575c6; /* Light Purple */
+    --color5: #7a5a94; /* Medium Purple */
+}
+
+.homepage {
+    display: flex;
+    height: 86vh;
+    background-color: var(--color3);
+}
+
+.sidebar {
+    width: 25vw;
+    height: 100%;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    height: 110%;
+    transition: width 0.3s ease;
+    overflow-y: auto;
+    padding-bottom: 100px;
+}
+
+.top-bar-container {
+    width: 100%;
+}
+
+.content {
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.bottom-bar-container {
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color3);
+    padding: 10px 20px;
+    height: 10vh;
+}
+
+.bottom-bar-left {
+    display: flex;
+    align-items: center;
+}
+
+.bottom-bar-center {
+    display: flex;
+    align-items: center;
+}
+
+.bottom-bar-right {
+    display: flex;
+    align-items: center;
+}
+
+.gallery-section,
+.recently-played-section,
+.recommendation-section {
+    margin: 20px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    color: #fff;
+}
+
+.show-more-button {
+    background-color: var(--color5);
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.show-more-button:hover {
+    background-color: var(--color4);
+}
+
+.album-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.album-item {
+    background-color: var(--color3);
+    border-radius: 8px;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.album-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.album-item .play-now {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--color2);
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.album-item:hover .play-now {
+    display: block;
+}
+
+.album-skeleton {
+    background-color: #333;
+    width: 150px;
+    height: 150px;
+    border-radius: 8px;
+}
+
+.main-content.right-bar-open {
+    margin-right: 18vw;
+}
+
+.main-content.queue-open {
+    margin-right: 18vw;
+}
+
+.top-bar.right-bar-open {
+    width: calc(100% - 18vw);
+}
+
+.top-bar.queue-open {
+    width: calc(100% - 18vw);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.play-now {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--color2);
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    display: none;
+    cursor: pointer;
+}
+
+.gallery-item:hover .play-now {
+    display: block;
+}
+
+.track-name {
+    margin-top: 5px;
+    color: #fff;
+}
+
+.browse-section {
+    padding: 20px;
+}
+
+.browse-section h2 {
+    color: #fff;
+}
+
+.album-name {
+    margin-top: 5px;
+    color: #fff;
+}

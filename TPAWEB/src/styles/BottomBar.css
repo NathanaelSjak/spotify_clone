@@ -1,0 +1,112 @@
+:root {
+    --color1: #456256; /* Dark Green */
+    --color2: #8CD867; /* Light Green */
+    --color3: #1C1A27; /* Dark Purple */
+    --color4: #9575C6; /* Light Purple */
+    --color5: #7A5A94; /* Medium Purple */
+    --progress-bar-color: #8CD867; /* Custom color for progress bar */
+    --progress-bar-thumb-color: #456256; /* Custom color for progress bar thumb */
+}
+
+.bottom-bar-container {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.bottom-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color3);
+    padding: 10px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    height: 70px;
+}
+
+.bottom-left-section {
+    display: flex;
+    align-items: center;
+}
+
+.bottom-album-image {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.bottom-song-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.bottom-song-title {
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 2px;
+}
+
+.bottom-song-artist {
+    color: #b3b3b3;
+    margin-top: 0;
+}
+
+.bottom-center-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+    margin: 0 20px;
+}
+
+.bottom-controls {
+    display: flex;
+    align-items: center;
+}
+
+.bottom-control-button {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 0 5px;
+}
+
+.bottom-control-button:hover {
+    color: var(--color2);
+}
+
+.bottom-progress-bar-container {
+    width: 80%;
+    margin-top: 5px;
+}
+
+.bottom-progress-bar {
+    width: 100%;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 5px;
+    background: var(--progress-bar-color);
+    outline: none;
+    border-radius: 5px;
+}
+
+.bottom-right-section {
+    display: flex;
+    align-items: center;
+}
+
+.bottom-volume-slider {
+    margin-left: 10px;
+    width: 100px;
+}
+
+.bottom-right-section > *:not(:first-child) {
+    margin-left: 10px;
+}

@@ -1,0 +1,31 @@
+:root {
+    --color1: #456256; /* Dark Green */
+    --color2: #8cd867; /* Light Green */
+    --color3: #1c1a27; /* Dark Purple */
+    --color4: #9575c6; /* Light Purple */
+    --color5: #7a5a94; /* Medium Purple */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color3);
+    color: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+    background-color: var(--color5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo {
+    height: 50px;
+}
